@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KimPedersen | Garden Design & Landscaping in Kolding</title>
+<meta name="description" content="KimPedersen – professional landscape gardener in Kolding, Denmark. Garden design, planting, lawns, patios and garden maintenance.">
+<style>
+:root{
+  --green:#2f5d3a; --green-d:#1f3f27; --leaf:#6a994e; --sand:#f6f1e7; --ink:#1d2a21; --muted:#5c6b60; --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.65}
+img{display:block;width:100%;height:100%;object-fit:cover;background:linear-gradient(135deg,#8fb573,#2f5d3a)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(31,63,39,.92);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:1.6rem;color:#fff;letter-spacing:.5px}
+.logo span{color:#b7d98f}
+nav a{color:#e9f2df;margin-left:26px;font-weight:500;font-size:.95rem}
+nav a:hover{color:#b7d98f}
+.btn{display:inline-block;background:var(--leaf);color:#fff;padding:14px 30px;border-radius:50px;font-weight:600;transition:.25s;border:2px solid var(--leaf)}
+.btn:hover{background:transparent;color:#fff;border-color:#fff;transform:translateY(-2px)}
+.btn.alt{background:transparent;border-color:#fff;margin-left:12px}
+.btn.alt:hover{background:#fff;color:var(--green-d)}
+
+/* Section 1: Hero + About */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;
+  background:linear-gradient(135deg,#2f5d3a,#6a994e)}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{filter:brightness(.55)}
+.hero .content{position:relative;padding-top:70px;max-width:700px}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:.8rem;color:#b7d98f;font-weight:600}
+.hero h1{font-family:Georgia,serif;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.1;margin:14px 0 20px}
+.hero p{font-size:1.15rem;color:#eef5e6;margin-bottom:32px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:100px 0}
+.about .pic{height:460px;border-radius:20px;overflow:hidden;box-shadow:0 25px 50px rgba(31,63,39,.25)}
+.about h2,.sec-title{font-family:Georgia,serif;font-size:clamp(1.9rem,4vw,2.8rem);color:var(--green-d);line-height:1.2;margin:10px 0 18px}
+.about p{color:var(--muted);margin-bottom:16px}
+.stats{display:flex;gap:34px;margin-top:26px}
+.stats b{display:block;font-size:2rem;color:var(--green);font-family:Georgia,serif}
+.stats small{color:var(--muted)}
+
+/* Section 2: Services */
+.services{background:var(--white);padding:100px 0}
+.center{text-align:center;max-width:640px;margin:0 auto 54px}
+.center p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:var(--sand);border-radius:18px;overflow:hidden;transition:.3s;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(31,63,39,.2)}
+.card .img{height:220px;overflow:hidden}
+.card .img img{transition:.6s}
+.card:hover .img img{transform:scale(1.08)}
+.card .txt{padding:24px}
+.card h3{font-family:Georgia,serif;color:var(--green-d);font-size:1.3rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.96rem}
+.banner{position:relative;margin-top:70px;border-radius:24px;overflow:hidden;height:340px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:var(--green)}
+.banner img{position:absolute;inset:0;filter:brightness(.5)}
+.banner div{position:relative;padding:20px;max-width:680px}
+.banner h3{font-family:Georgia,serif;font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px}
+.banner p{margin-bottom:22px;color:#eef5e6}
+
+/* Section 3: Contact */
+.contact{background:var(--green-d);color:#fff;padding:100px 0 40px}
+.contact .sec-title{color:#fff}
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:stretch}
+.info p{color:#cfe0c3;margin-bottom:28px}
+.item{display:flex;gap:16px;margin-bottom:24px;align-items:flex-start}
+.ico{flex:0 0 48px;height:48px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;font-size:1.2rem}
+.item h4{font-size:.8rem;text-transform:uppercase;letter-spacing:2px;color:#b7d98f;margin-bottom:2px}
+.item a:hover{color:#b7d98f}
+.map{border-radius:20px;overflow:hidden;min-height:380px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+footer{margin-top:70px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);text-align:center;color:#a9c299;font-size:.9rem}
+
+/* Responsive */
+@media(max-width:900px){
+  .about,.cgrid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  nav a:not(.cta){display:none}
+  .about .pic{height:340px}
+}
+@media(max-width:600px){
+  .grid{grid-template-columns:1fr}
+  .btn.alt{margin:12px 0 0}
+  .stats{gap:20px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="logo">Kim<span>Pedersen</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+12184164929" class="cta btn" style="padding:9px 22px;margin-left:26px">Call Now</a>
+    </nav>
+  </div>
+</header>
+
+<!-- SECTION 1: HOME + ABOUT -->
+<section id="home">
+  <div class="hero">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1800&q=80" alt="Beautiful green garden with flowers"></div>
+    <div class="wrap">
+      <div class="content">
+        <div class="eyebrow">Landscape Gardener · Kolding, Denmark</div>
+        <h1>Gardens designed to be lived in.</h1>
+        <p>From first sketch to the last plant, KimPedersen creates beautiful, healthy and low-maintenance gardens that grow better every year.</p>
+        <a href="#contact" class="btn">Get a Free Quote</a>
+        <a href="#services" class="btn alt">Our Services</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap about">
+    <div class="pic"><img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1000&q=80" alt="Gardener working with plants"></div>
+    <div>
+      <div class="eyebrow" style="color:var(--leaf)">About Us</div>
+      <h2>Your local landscape gardener</h2>
+      <p>Anlægsgartner Kim Pedersen is a professional garden and landscaping service based in Kolding. We combine Danish craftsmanship with a love for nature to turn every outdoor space into a place you'll enjoy all year round.</p>
+      <p>Whether you need a complete garden makeover, a new terrace, or regular care for your lawn and hedges, we deliver reliable, high-quality work with attention to every detail.</p>
+      <div class="stats">
+        <div><b>15+</b><small>Years of experience</small></div>
+        <div><b>500+</b><small>Gardens created</small></div>
+        <div><b>100%</b><small>Satisfaction focus</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2: SERVICES -->
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow" style="color:var(--leaf)">What We Do</div>
+      <h2 class="sec-title">Our garden services</h2>
+      <p>Complete outdoor solutions for private homes, families and businesses.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="img"><img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=800&q=80" alt="Garden design" loading="lazy"></div>
+        <div class="txt"><h3>Garden Design</h3><p>Custom garden plans tailored to your space, style and budget, from cosy courtyards to large family gardens.</p></div>
+      </article>
+      <article class="card">
+        <div class="img"><img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?auto=format&fit=crop&w=800&q=80" alt="Flower planting" loading="lazy"></div>
+        <div class="txt"><h3>Planting &amp; Flowers</h3><p>Carefully chosen trees, shrubs, perennials and seasonal flowers that thrive in Danish climate.</p></div>
+      </article>
+      <article class="card">
+        <div class="img"><img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=80" alt="Garden maintenance" loading="lazy"></div>
+        <div class="txt"><h3>Garden Maintenance</h3><p>Lawn care, hedge trimming, pruning and seasonal clean-ups to keep your garden perfect all year.</p></div>
+      </article>
+    </div>
+
+    <div class="banner">
+      <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1800&q=80" alt="Green landscape banner" loading="lazy">
+      <div>
+        <h3>Ready to transform your garden?</h3>
+        <p>Tell us about your project and get a free, no-obligation quote.</p>
+        <a href="tel:+12184164929" class="btn">Call +1 218 416 4929</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="cgrid">
+      <div class="info">
+        <div class="eyebrow">Contact</div>
+        <h2 class="sec-title">Let's talk about your garden</h2>
+        <p>Visit us, call us, or drop by to discuss your next project. We're happy to help.</p>
+
+        <div class="item">
+          <div class="ico">📍</div>
+          <div><h4>Address</h4>
+            Anlægsgartner Kim Pedersen<br>Drosselvej 12<br>6000 Kolding<br>Denmark
+          </div>
+        </div>
+        <div class="item">
+          <div class="ico">📞</div>
+          <div><h4>Phone</h4><a href="tel:+12184164929">+1 218 416 4929</a></div>
+        </div>
+        <a href="tel:+12184164929" class="btn">Call Now</a>
+      </div>
+      <div class="map">
+        <iframe title="Map of Drosselvej 12, 6000 Kolding" loading="lazy"
+          src="https://maps.google.com/maps?q=Drosselvej%2012%2C%206000%20Kolding%2C%20Denmark&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </div>
+    <footer>© <script>document.write(new Date().getFullYear())</script> KimPedersen – Anlægsgartner Kim Pedersen, Kolding, Denmark. All rights reserved.</footer>
+  </div>
+</section>
+
+</body>
+</html>
